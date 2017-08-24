@@ -123,4 +123,4 @@ Ermittelter Registrierungsbeginn
 Aufgrund der Angaben wurde folgender
 möglicher Registrierungsbeginn ermittelt
 01.04.2017
-Υπουργείο Διοικητικής ΑνασυγκρότησηςΕθνικό Κέντρο Δημόσιας Διοίκησης και ΑυτοδιοίκησηςΜονάδα Τεκμηρίωσης και Καινοτομιών http://www.opengov.gr/home/category/users/ictc
+Υπουργείο Διοικητικής ΑνασυγκρότησηςΕθνικό Κέντρο Δημόσιας Διοίκησης και ΑυτοδιοίκησηςΜονάδα Τεκμηρίωσης https://hellinikon.com/
