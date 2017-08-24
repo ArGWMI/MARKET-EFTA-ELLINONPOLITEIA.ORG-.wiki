@@ -1,4 +1,5 @@
 MARKET-EFTA-ELLINONPOLITEIA.ORG
+http://www.opengov.gr/home/category/users/ictc
 Eingang auf Server: 17.03.2017,01:13:45
 Transferticket: 2000086026294500517
 Erstellungsdatum: 17.03.2017
@@ -122,3 +123,4 @@ Ermittelter Registrierungsbeginn
 Aufgrund der Angaben wurde folgender
 möglicher Registrierungsbeginn ermittelt
 01.04.2017
+Υπουργείο Διοικητικής ΑνασυγκρότησηςΕθνικό Κέντρο Δημόσιας Διοίκησης και ΑυτοδιοίκησηςΜονάδα Τεκμηρίωσης και Καινοτομιών http://www.opengov.gr/home/category/users/ictc
