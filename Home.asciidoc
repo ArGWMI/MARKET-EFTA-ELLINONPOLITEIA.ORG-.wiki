@@ -1,5 +1,31 @@
 MARKET-EFTA-ELLINONPOLITEIA.ORG
+ https://hellinikon.com/ Historic City Eco City PROJECT ELLINON POLITEIA 
+BIC EFGBGRAA
+IBAN GR1902603330000390200012234
+FBAR E-Filing FAQs
+V 1.0 March 28, 2014
+1. Who is considered an individual filer?
+An individual filer is a natural person who owns a reportable foreign financial account or has signature authority but no financial interest in a reportable foreign financial account that requires the filing of an FBAR for the reportable year. An individual who jointly owns an account with a spouse may file a single FBAR report as an individual filer. See FAQ 2. An individual can use the No Registration FBAR page (http://bsaefiling.fincen.treas.gov/NoRegFBARFiler.html) on the BSA E-Filing System to file their FBAR. Please review the How To E-File document before starting your electronic submission. (http://bsaefiling.fincen.treas.gov/docs/FBAR_EFILING.pdf)
 http://www.opengov.gr/home/category/users/ictc
+Answers to the Questions
+on the CPSS‐IOSCO Disclosure Framework for
+Securities Settlement Systems
+Prepared by
+CYPRUS STOCK EXCHANGE
+July 2014
+Contact
+Angeliki Frangou
+Head of Central Depository
+and Central Registry
+Cyprus Stock Exchange
+71‐73 Lord Byron Avenue,
+1096 Nicosia
+P.O. Box 25427,
+1309 Nicosia
+Tel.: 357‐22712300
+Fax.: 357‐22570308
+E‐mail: info@cse.com.cy
+Website: www.cse.com.cy
 Eingang auf Server: 17.03.2017,01:13:45
 Transferticket: 2000086026294500517
 Erstellungsdatum: 17.03.2017
